@@ -42,10 +42,16 @@ python -m pytest -v
 ├── tests/
 │   └── test_core.py        # Pytest test suite
 ├── reports/
-│   └── findings.md         # Verified analytical findings & methodology
+│   ├── findings.md         # Verified analytical findings & methodology
+│   └── research_paper.md   # Full empirical research paper (2015–2025)
+├── ferry-ticket-activity-analytics.mp4  # Dashboard walkthrough demo video
 ├── .streamlit/config.toml  # Theme configuration
 └── requirements.txt
 ```
+
+## Research Paper & Demo Video
+- **Research Paper:** [`reports/research_paper.md`](reports/research_paper.md) — Full study covering data quality auditing, statistical testing, Isolation Forest anomaly detection, and `HistGradientBoosting` forecasting evaluation.
+- **Video Demo:** [`ferry-ticket-activity-analytics.mp4`](ferry-ticket-activity-analytics.mp4)
 
 ## Deploy to Streamlit Community Cloud
 1. Go to [share.streamlit.io](https://share.streamlit.io) and select this repository.
